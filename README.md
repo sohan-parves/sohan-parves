@@ -60,7 +60,7 @@ cybersecurity.
 
 -   **GitHub:** [@sohan-parves](https://github.com/sohan-parves)
 -   **All repositories:** [Browse my
-    projects](https://github.com/sohan-parves?tab=repositories)
+    repositories](https://github.com/sohan-parves?tab=repositories)
 
 ------------------------------------------------------------------------
 
