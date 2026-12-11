@@ -1,68 +1,92 @@
-# Sohan Parves
+# 👋 Hey, I'm Sohan Parves
 
-**Software Engineering Student · Aspiring Cybersecurity Professional**
+<h3 align="center">Software Engineering Student · Aspiring Cybersecurity Professional</h3>
 
-I'm a Software Engineering student at **Daffodil International
-University**. I'm learning how software is designed and built,
-practising programming and problem-solving, and working towards my
-long-term goal of becoming a **cybersecurity expert**.
+<p align="center">
+  <a href="https://github.com/sohan-parves">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/sohan-parves?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-Projects-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-[GitHub Profile](https://github.com/sohan-parves) ·
-[Repositories](https://github.com/sohan-parves?tab=repositories)
+<p align="center">
+  <i>Building my skills, one project at a time.</i>
+</p>
 
-------------------------------------------------------------------------
+---
 
-## About Me
+## 🧑‍💻 About Me
 
--   🎓 Software Engineering student at Daffodil International
-    University.
--   🔐 My long-term goal is to become a cybersecurity expert.
--   💻 Currently strengthening my programming fundamentals.
--   🧠 Practising algorithms and learning to solve problems step by
-    step.
--   🛠️ I learn by experimenting, writing code, and building projects.
--   🌍 I hope to use technology to help protect people from cyber
-    threats and online harassment.
+I'm a Software Engineering student at **Daffodil International University**, passionate about technology, programming, and understanding how software works behind the scenes.
 
-## What I've Studied and Practised
+I enjoy learning by experimenting, solving problems, and turning ideas into working projects.
 
-*These describe my current learning and practice, not professional-level
-expertise.*
+My long-term ambition is to become a **Cybersecurity Professional** and contribute to making the digital world safer.
 
-  -----------------------------------------------------------------------
-  Area                                Topics
-  ----------------------------------- -----------------------------------
-  **Java**                            Fundamentals, arrays, strings,
-                                      loops, OOP concepts, `ArrayList`,
-                                      and basic Swing GUI practice
+- 🎓 Software Engineering Student
+- 💻 Exploring software development and programming
+- 🧠 Improving logical thinking and problem-solving
+- 🔐 Working towards a career in cybersecurity
+- 🚀 Learning through practical projects and experimentation
 
-  **C**                               Programming fundamentals and
-                                      algorithm exercises
+---
 
-  **Algorithms**                      Practised LCS, Coin Change, and
-                                      Dijkstra's algorithm
+## ⚙️ Technologies & Skills
 
-  **Web**                             HTML, CSS, and beginner-level
-                                      JavaScript
-  -----------------------------------------------------------------------
+*Currently learning and practising:*
 
-## My Cybersecurity Goal
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-Beginner-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
 
-Cybersecurity is the field I want to grow into. I want to understand how
-software and systems can be vulnerable, how those weaknesses can be
-prevented, and how people can stay safer online.
+### 📚 What I've Practised
 
-I'm still at the learning stage. My current focus is building strong
-programming and computer science foundations before moving deeper into
-cybersecurity.
+| Area | Learning Topics |
+|---|---|
+| ☕ Java | OOP, Arrays, Strings, ArrayList, Swing GUI |
+| ⚡ C | Programming fundamentals and implementation |
+| 🧩 Algorithms | LCS, Coin Change, Dijkstra's Algorithm |
+| 🌐 Web | HTML, CSS, JavaScript, PHP fundamentals |
 
-## Connect
+---
 
--   **GitHub:** [@sohan-parves](https://github.com/sohan-parves)
--   **All repositories:** [Browse my
-    repositories](https://github.com/sohan-parves?tab=repositories)
+## 🔐 My Cybersecurity Journey
 
-------------------------------------------------------------------------
+Cybersecurity is more than a career goal for me; it's an area I want to understand deeply.
 
-*Learning honestly. Building step by step. Working towards a safer
-digital world.* 🔐
+I'm interested in learning:
+
+- 🔍 Vulnerability analysis and security fundamentals
+- 🛡️ Secure software development
+- 🌐 Network and application security
+- 🔒 Data protection and digital privacy
+- ⚠️ Understanding and preventing cyber threats
+
+I'm currently focusing on strengthening my programming and computer science foundations before moving deeper into cybersecurity.
+
+---
+
+## 🤝 Let's Connect
+
+<p>
+  <a href="https://github.com/sohan-parves">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/sohan-parves?tab=repositories">
+    <img src="https://img.shields.io/badge/My_Projects-Explore-blue?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>Learn. Build. Break. Understand. Secure.</b>
+  <br/>
+  <i>Working towards a safer digital future. 🔐</i>
+</p>
