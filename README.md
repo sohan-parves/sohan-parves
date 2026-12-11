@@ -1,97 +1,113 @@
 ::: {align="center"}
-# Hi, I'm Sohan Parves 👋
+# SOHAN PARVES
 
-### Software Engineering Student \| Aspiring Cybersecurity Professional
+### Software Engineering Student · Aspiring Cybersecurity Professional
 
-I'm a Software Engineering student at Daffodil International University.
-I enjoy learning how software works, practising programming, and
-building small applications and interactive projects.
+I'm a Software Engineering student at **Daffodil International
+University**.
 
-My long-term goal is to work in **cybersecurity** and help make the
-digital world safer.
+I'm learning how software is designed and built, practising programming
+and problem-solving, and working towards my long-term goal of becoming a
+**cybersecurity expert**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-sohan--parves-181717?style=for-the-badge&logo=github)](https://github.com/sohan-parves)
+[![GitHub](https://img.shields.io/badge/GitHub-sohan--parves-181717?style=flat-square&logo=github)](https://github.com/sohan-parves)
+[![Repositories](https://img.shields.io/badge/Public%20repositories-Explore-2F80ED?style=flat-square&logo=github)](https://github.com/sohan-parves?tab=repositories)
 :::
 
 ------------------------------------------------------------------------
 
 ## About Me
 
--   🎓 Studying Software Engineering at **Daffodil International
-    University**.
--   🔐 Working towards my long-term goal of becoming a **cybersecurity
-    expert**.
--   💻 Learning programming fundamentals and how applications are built.
--   🧠 Practising problem-solving and algorithms as part of my studies.
--   🛠️ I learn by experimenting with ideas and building projects.
--   🌱 Still learning --- this profile reflects my journey, not
-    professional expertise.
+-   🎓 Software Engineering student at Daffodil International
+    University.
+-   🔐 My long-term goal is to become a cybersecurity expert.
+-   💻 Currently strengthening my programming fundamentals.
+-   🧠 Practising algorithms and learning to solve problems step by
+    step.
+-   🛠️ I learn by experimenting, writing code, and building projects.
+-   🌍 I hope to use technology to help protect people from cyber
+    threats and online harassment.
 
-## What I'm Learning and Practising
+## Current Learning
 
-These are learning areas and technologies I have worked with or studied.
-They are **not claims of professional-level proficiency**.
+The items below describe topics I have studied or practised. They are
+not claims of professional expertise.
 
--   **Java:** fundamentals, arrays, strings, loops, OOP concepts,
-    collections, and basic Swing GUI practice.
--   **C:** programming exercises and algorithm practice, including
-    dynamic programming.
--   **Web fundamentals:** HTML, CSS, and JavaScript.
--   **Other technologies listed on my GitHub profile:** PHP and MySQL.
+  -----------------------------------------------------------------------
+  Area                                My current experience
+  ----------------------------------- -----------------------------------
+  Java                                Fundamentals, arrays, strings,
+                                      loops, OOP concepts, ArrayList, and
+                                      basic Swing GUI practice
 
-## Selected Projects
+  C                                   Programming fundamentals and
+                                      algorithm exercises
 
-### [Sorting Visualization](https://github.com/sohan-parves/sorting-visualization)
+  Algorithms                          Practised LCS, Coin Change, and
+                                      Dijkstra's algorithm
 
-An interactive browser-based project for learning sorting algorithms. It
-visualizes eight algorithms with animated bars, step-by-step
-explanations, code-line highlighting, variable values, and custom
-arrays.
+  Web                                 HTML, CSS, and beginner-level
+                                      JavaScript
 
-[**Live demo**](https://sohan-parves.github.io/sorting-visualization/)
+  Development                         Building and experimenting with
+                                      small web and Android projects
+  -----------------------------------------------------------------------
 
-### [DIU Transport Schedule App](https://github.com/sohan-parves/DIU_Transport_Schedule_App)
+## Featured Projects
 
-An Android application project for the DIU transport schedule. The
-public repository contains an Android/Gradle project and Kotlin source.
+### 1. Sorting Visualization
 
-### [Best-Friend](https://github.com/sohan-parves/Best-Friend)
+[![Repository](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/sohan-parves/sorting-visualization)
+[![Live
+Demo](https://img.shields.io/badge/Live-Demo-2F80ED?style=flat-square&logo=googlechrome&logoColor=white)](https://sohan-parves.github.io/sorting-visualization/)
+
+An interactive browser-based project for understanding sorting
+algorithms. It includes animated visualizations and step-by-step
+explanations.
+
+### 2. DIU Transport Schedule App
+
+[![Repository](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/sohan-parves/DIU_Transport_Schedule_App)
+
+An Android application project related to the Daffodil International
+University transport schedule. The public repository contains an
+Android/Gradle project and Kotlin source.
+
+### 3. Best-Friend
+
+[![Repository](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/sohan-parves/Best-Friend)
+[![Live
+Demo](https://img.shields.io/badge/Live-Demo-2F80ED?style=flat-square&logo=googlechrome&logoColor=white)](https://sohan-parves.github.io/Best-Friend/)
 
 A web project built with HTML, CSS, and JavaScript.
 
-[**Live demo**](https://sohan-parves.github.io/Best-Friend/)
+### 4. CustomLiveWall
 
-### [CustomLiveWall](https://github.com/sohan-parves/CustomLiveWall)
+[![Repository](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/sohan-parves/CustomLiveWall)
 
-A macOS project intended to help set up custom live wallpapers. The
+A macOS project focused on setting up custom live wallpapers. The public
 repository contains an Xcode project.
 
 ## My Cybersecurity Goal
 
-Cybersecurity is the direction I want to grow into. I want to understand
-how systems and applications can be attacked, how vulnerabilities can be
+Cybersecurity is the field I want to grow into. I want to understand how
+software and systems can be vulnerable, how those weaknesses can be
 prevented, and how people can stay safer online.
 
-Topics I hope to study further:
+I still have a lot to learn. I'm building my programming and computer
+science foundations first, and I plan to develop my cybersecurity
+knowledge through consistent study and practical work.
 
--   Network and operating-system fundamentals
--   Web application security
--   Secure coding
--   Ethical hacking and penetration testing
--   Digital safety and cyber-harassment prevention
+## Find Me
 
-These are future learning goals; I am not presenting them as skills or
-experience I already have.
-
-## Find Me on GitHub
-
--   GitHub: [@sohan-parves](https://github.com/sohan-parves)
--   Public repositories: [Browse my
+-   **GitHub:**
+    [github.com/sohan-parves](https://github.com/sohan-parves)
+-   **All repositories:** [Explore my
     projects](https://github.com/sohan-parves?tab=repositories)
 
 ------------------------------------------------------------------------
 
 ::: {align="center"}
-**Learning step by step. Building with curiosity. Aiming to make
-technology safer.** 🔐
+*Learning honestly. Building step by step. Working towards a safer
+digital world.*
 :::
