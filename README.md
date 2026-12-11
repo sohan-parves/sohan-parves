@@ -46,40 +46,6 @@ expertise.*
                                       JavaScript
   -----------------------------------------------------------------------
 
-## Featured Projects
-
-### 1. Sorting Visualization
-
-[**View source
-code**](https://github.com/sohan-parves/sorting-visualization) · [**Try
-live demo**](https://sohan-parves.github.io/sorting-visualization/)
-
-An interactive browser-based project for understanding sorting
-algorithms through visual demonstrations and step-by-step explanations.
-
-### 2. DIU Transport Schedule App
-
-[**View source
-code**](https://github.com/sohan-parves/DIU_Transport_Schedule_App)
-
-An Android application project related to the Daffodil International
-University transport schedule. The public repository contains an
-Android/Gradle project and Kotlin source.
-
-### 3. Best-Friend
-
-[**View source code**](https://github.com/sohan-parves/Best-Friend) ·
-[**Try live demo**](https://sohan-parves.github.io/Best-Friend/)
-
-A web project built with HTML, CSS, and JavaScript.
-
-### 4. CustomLiveWall
-
-[**View source code**](https://github.com/sohan-parves/CustomLiveWall)
-
-A macOS project focused on setting up custom live wallpapers. The public
-repository contains an Xcode project.
-
 ## My Cybersecurity Goal
 
 Cybersecurity is the field I want to grow into. I want to understand how
